@@ -1,3 +1,16 @@
+/* FONTS */
+@font-face {
+  font-family: 'Karla';
+  src: url(/assets/fonts/Karla-VariableFont_wght.ttf) format('truetype');
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Karla';
+  src: url(/assets/fonts/Karla-Italic-VariableFont_wght.ttf) format('truetype');
+  font-style: italic;
+}
+
 /* CUSTOM PROPERTIES */
 :root {
   --clr-green-200: hsl(148, 38%, 91%);
@@ -76,4 +89,10 @@ svg {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* TYPOGRAPHY */
+body {
+  font-size: 1rem;
+  font-family: 'Karla', Arial, Helvetica, sans-serif;
 }
