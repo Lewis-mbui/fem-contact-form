@@ -7,13 +7,51 @@
     <title>Contact Form</title>
   </head>
   <body>
-    <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga officia
-      expedita libero nisi eveniet iusto! Reprehenderit maxime asperiores, enim
-      animi voluptatum harum sit cum alias eaque, praesentium numquam nihil,
-      eius ex. Molestias est, dignissimos, deleniti nobis tempora vitae fuga
-      veniam aliquam possimus, sapiente doloremque incidunt maxime neque.
-      Eligendi, eos inventore!
-    </p>
+    <main class="container">
+      <h1 class="title">Contact Us</h1>
+
+      <form class="contact-form">
+        <div class="form-control">
+          <label for="first-name">First Name</label>
+          <input type="text" id="first-name" />
+        </div>
+
+        <div class="form-control">
+          <label for="last-name">Last Name</label>
+          <input type="text" id="last-name" />
+        </div>
+
+        <div class="form-control">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" />
+        </div>
+
+        <div class="form-control">
+          <label>Query Type</label>
+          <div class="query-options">
+            <div class="option">
+              <input name="query-type" type="radio" id="general" />
+              <label for="general">General Enquiry</label>
+            </div>
+            <div class="option">
+              <input type="radio" name="query-type" id="support" />
+              <label for="support">Support Request</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-control">
+          <label for="message">Message</label>
+          <textarea id="message"></textarea>
+        </div>
+
+        <div class="form-control">
+          <input type="checkbox" id="consent" />
+          <label for="consent">I consent to being contacted by the team</label>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </main>
   </body>
 </html>
