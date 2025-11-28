@@ -15,6 +15,7 @@
 :root {
   --clr-green-200: hsl(148, 38%, 91%);
   --clr-green-600: hsl(169, 82%, 27%);
+  --clr-green-800: hsl(169, 85%, 10%);
   --clr-red: hsl(0, 66%, 54%);
 
   --clr-white: hsl(0, 0%, 100%);
@@ -104,7 +105,9 @@ input, button {
 
 .container {
   background-color: var(--clr-white);
-  padding: 2rem 1.4rem;
+  padding: 1rem 1.4rem;
+  max-width: 450px;
+  margin-inline: auto;
 }
 
 .title {
@@ -114,12 +117,34 @@ input, button {
 
 .contact-form {
   display: grid;
+  align-items: start;
   width: 100%;
+}
+
+.contact-form > *:not(.consent, .submit-button) {
+  margin-top: 1.075rem;
 }
 
 .form-control {
   display: grid;
+  align-items: start;
   width: 100%;
+}
+
+.form-control .error-message {
+  display: none
+}
+
+.form-control.error .error-message {
+  display: block;
+  font-size: .875rem;
+  color: var(--clr-red);
+  margin-top: 6px;
+}
+
+.form-control.error input:not([type="checkbox"], [type="radio"]) {
+  border-color: var(--clr-red);
+  outline: 0;
 }
 
 .form-control > label {
@@ -146,7 +171,7 @@ textarea {
 
 input:not([type="checkbox"], [type="radio"]):focus, 
 textarea:focus {
-  border: 2px solid var(--clr-green-600);
+  outline: 1px solid var(--clr-green-600);
 }
 
 .query-options {
@@ -159,19 +184,33 @@ textarea:focus {
   border: 1px solid var(--clr-grey-500);
   padding: .5rem .9rem;
   border-radius: 4px;
+  cursor: pointer;
 }
 
-.query-options .option:focus-within {
-  border: 2px solid var(--clr-green-600);
+.query-options .option:focus-within,
+.query-options .option:hover{
+  outline: 1px solid var(--clr-green-600);
 }
 
-.query-options .option > label {
+.query-options .option:has(input:checked) {
+  background-color: var(--clr-green-200);
+}
+
+.query-options .option > input{
+  accent-color: var(--clr-green-600);
+}
+
+.query-options .option > p {
   margin-left: 6px;
+  display: inline-block;
 }
 
 .textarea {
-  /* display: inline-block; */
-  height: 15rem;
+  height: 12rem;
+}
+
+.consent {
+  margin-block: 2rem;
 }
 
 .input-group {
@@ -184,10 +223,11 @@ textarea:focus {
 .input-group input {
   width: 20px;
   height: 20px;
+  accent-color: var(--clr-green-600);
 }
 
 .input-group input:focus {
-  outline: 1px solid var(--clr-green-600);
+  outline: 2px solid var(--clr-green-600);
   outline-offset: -1px;
 }
 
@@ -203,7 +243,30 @@ textarea:focus {
 
 .submit-button:hover,
 .submit-button:focus {
-  opacity: .8;
+  background-color: var(--clr-green-800);
 }
 
+@media (min-width: 37.5em) {
+  .container {
+    max-width: 620px;
+    padding-inline: 1.8rem;
+  }
 
+  .contact-form {
+    grid-template-columns: 1fr 1fr;
+    column-gap: .8rem;
+  }
+
+  .contact-form > *:not(.inline) {
+    grid-column: 1 / -1;
+  }
+
+  .query-options {
+    grid-template-columns: repeat(2, 1fr);
+    gap: .8rem;
+  }
+
+  .textarea {
+    height: 8rem;
+  }
+}

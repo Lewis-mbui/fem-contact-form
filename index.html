@@ -11,13 +11,13 @@
       <h1 class="title">Contact Us</h1>
 
       <form class="contact-form">
-        <div class="form-control">
+        <div class="form-control inline">
           <label for="first-name">First Name</label>
           <input type="text" id="first-name" />
           <p class="error-message">Some error message</p>
         </div>
 
-        <div class="form-control">
+        <div class="form-control inline">
           <label for="last-name">Last Name</label>
           <input type="text" id="last-name" />
           <p class="error-message">Some error message</p>
@@ -32,14 +32,14 @@
         <div class="form-control">
           <label>Query Type</label>
           <div class="query-options">
-            <div class="option">
+            <label for="general" class="option">
               <input name="query-type" type="radio" id="general" />
-              <label for="general">General Enquiry</label>
-            </div>
-            <div class="option">
+              <p>General Enquiry</p>
+            </label>
+            <label for="support" class="option">
               <input type="radio" name="query-type" id="support" />
-              <label for="support">Support Request</label>
-            </div>
+              <p>Support Request</p>
+            </label>
           </div>
           <p class="error-message">Some error message</p>
         </div>
