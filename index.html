@@ -10,26 +10,26 @@
     <main class="container">
       <h1 class="title">Contact Us</h1>
 
-      <form class="contact-form">
-        <div class="form-control inline">
+      <form class="contact-form" novalidate>
+        <div class="js-form-control form-control inline">
           <label for="first-name">First Name</label>
           <input type="text" id="first-name" />
-          <p class="error-message">Some error message</p>
+          <p class="js-error-message error-message">Some error message</p>
         </div>
 
-        <div class="form-control inline">
+        <div class="js-form-control form-control inline">
           <label for="last-name">Last Name</label>
           <input type="text" id="last-name" />
-          <p class="error-message">Some error message</p>
+          <p class="js-error-message error-message">Some error message</p>
         </div>
 
-        <div class="form-control">
+        <div class="js-form-control form-control">
           <label for="email">Email Address</label>
           <input type="email" id="email" />
-          <p class="error-message">Some error message</p>
+          <p class="js-error-message error-message">Some error message</p>
         </div>
 
-        <div class="form-control">
+        <div class="js-form-control form-control">
           <label>Query Type</label>
           <div class="query-options">
             <label for="general" class="option">
@@ -41,23 +41,23 @@
               <p>Support Request</p>
             </label>
           </div>
-          <p class="error-message">Some error message</p>
+          <p class="js-error-message error-message">Some error message</p>
         </div>
 
-        <div class="form-control">
+        <div class="js-form-control form-control">
           <label for="message">Message</label>
           <textarea class="textarea" id="message"></textarea>
-          <p class="error-message">Some error message</p>
+          <p class="js-error-message error-message">Some error message</p>
         </div>
 
-        <div class="form-control consent">
+        <div class="js-form-control form-control consent">
           <div class="input-group">
             <input type="checkbox" id="consent" />
             <label for="consent"
               >I consent to being contacted by the team</label
             >
           </div>
-          <p class="error-message">Some error message</p>
+          <p class="js-error-message error-message">Some error message</p>
         </div>
 
         <button class="submit-button" type="submit">Submit</button>
@@ -73,5 +73,7 @@
         </div>
       </form>
     </main>
+
+    <script src="/scripts/index.js"></script>
   </body>
 </html>

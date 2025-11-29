@@ -147,7 +147,8 @@ input, button {
   margin-top: 6px;
 }
 
-.form-control.error input:not([type="checkbox"], [type="radio"]) {
+.form-control.error input:not([type="checkbox"], [type="radio"]),
+.form-control.error textarea {
   border-color: var(--clr-red);
   outline: 0;
 }
@@ -212,6 +213,7 @@ textarea:focus {
 
 .textarea {
   height: 12rem;
+  resize: none;
 }
 
 .consent {
